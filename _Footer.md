@@ -18,3 +18,17 @@ ThreadPool :
 
 ![Test1000ThreadPOOl](https://user-images.githubusercontent.com/94143804/212310992-a7be2f63-0934-44d3-a30d-9b18152cca89.png)
 
+------------------------------------------------------------------------------------------------------------------------------------
+* Testing with 10,000 files , seed = 10 and bound = 100000
+
+Normal :
+
+![10000TEST](https://user-images.githubusercontent.com/94143804/212313119-6c74d02e-c81b-4517-8e0a-5319b1912259.png)
+
+Threads 🥇 :
+ 
+![10000threads](https://user-images.githubusercontent.com/94143804/212313183-ed484d24-5501-44c2-9b8c-02064f487779.png)
+
+ThreadPool :
+
+![10000THREADPOOL](https://user-images.githubusercontent.com/94143804/212313240-8722a6e8-af2a-47af-b9e0-e8356749ab89.png)
